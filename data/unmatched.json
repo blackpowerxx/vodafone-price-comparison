@@ -1481,6 +1481,12 @@
       "raw_name": "vivo X500 Pro Max 12GB+512GB Smartphone mit ZEISS Teleobjektiverweiterung",
       "scraped_at": "2026-11-28T09:59:24.304723+00:00",
       "suggested_id": "vivo-x500-pro-max-teleobjektiverweiterung-512gb"
+    },
+    {
+      "source": "amazon_uk",
+      "raw_name": "POCO X8 Pro MAX Smartphone 12+256GB White Flagship Dimensity 9500s",
+      "scraped_at": "2026-12-01T18:53:22.077577+00:00",
+      "suggested_id": "xiaomi-poco-x8-pro-max-12-flagship-9500s-256gb"
     }
   ]
 }
