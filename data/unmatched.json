@@ -1487,6 +1487,36 @@
       "raw_name": "POCO X8 Pro MAX Smartphone 12+256GB White Flagship Dimensity 9500s",
       "scraped_at": "2026-12-01T18:53:22.077577+00:00",
       "suggested_id": "xiaomi-poco-x8-pro-max-12-flagship-9500s-256gb"
+    },
+    {
+      "source": "amazon_de",
+      "raw_name": "Apple iPhone SE 3. Generation, 128GB, Mitternacht (Generalüberholt)",
+      "scraped_at": "2026-12-03T00:05:49.830899+00:00",
+      "suggested_id": "apple-iphone-se-3-generation-128gb"
+    },
+    {
+      "source": "amazon_de",
+      "raw_name": "Oppo Enco Air5 Pro In-Ear-Kopfhörer, Bluetooth 6.0, 55dB ANC, Matte Black",
+      "scraped_at": "2026-12-03T00:06:21.547969+00:00",
+      "suggested_id": "oppo-enco-air5-pro-in-ear-kopfhorer"
+    },
+    {
+      "source": "amazon_de",
+      "raw_name": "TCL P80 5G Smartphone Schlankes Design 6,83'' AMOLED 50MP OIS 256GB Gold",
+      "scraped_at": "2026-12-03T00:06:21.577211+00:00",
+      "suggested_id": "tcl-p80-schlankes-design-6-256gb"
+    },
+    {
+      "source": "amazon_de",
+      "raw_name": "XIAOMI REDMI Note 15 5G Smartphone 6+128GB, 5520mAh, 108MP Kamera, Schwarz",
+      "scraped_at": "2026-12-03T00:06:31.021887+00:00",
+      "suggested_id": "xiaomi-redmi-note-15-6-128gb"
+    },
+    {
+      "source": "amazon_de",
+      "raw_name": "nubia Neo 5 GT 5G Gaming Smartphone 12+256GB 6,8\" AMOLED NFC Phantomschwarz",
+      "scraped_at": "2026-12-03T00:06:31.057425+00:00",
+      "suggested_id": "nubia-neo-5-gt-gaming-12-6-256gb"
     }
   ]
 }
