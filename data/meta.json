@@ -1,59 +1,59 @@
 {
-  "last_full_scrape": "2026-12-03T00:04:57.061171+00:00",
+  "last_full_scrape": "2026-12-04T02:57:24.362488+00:00",
   "sources": {
     "vodafone_uk": {
       "status": "ok",
-      "scraped_at": "2026-12-03T00:06:43.480333+00:00",
+      "scraped_at": "2026-12-04T02:58:44.396303+00:00",
       "device_count": 28
     },
     "ee": {
       "status": "ok",
-      "scraped_at": "2026-12-03T00:06:43.480406+00:00",
-      "device_count": 0
+      "scraped_at": "2026-12-04T02:58:44.397955+00:00",
+      "device_count": 9
     },
     "o2_uk": {
       "status": "ok",
-      "scraped_at": "2026-12-03T00:06:43.480444+00:00",
+      "scraped_at": "2026-12-04T02:58:44.398014+00:00",
       "device_count": 0
     },
     "three_uk": {
       "status": "ok",
-      "scraped_at": "2026-12-03T00:06:43.480488+00:00",
+      "scraped_at": "2026-12-04T02:58:44.398057+00:00",
       "device_count": 0
     },
     "amazon_uk": {
       "status": "ok",
-      "scraped_at": "2026-12-03T00:06:43.483241+00:00",
+      "scraped_at": "2026-12-04T02:58:44.398103+00:00",
       "device_count": 0
     },
     "currys": {
       "status": "ok",
-      "scraped_at": "2026-12-03T00:06:43.483287+00:00",
+      "scraped_at": "2026-12-04T02:58:44.398142+00:00",
       "device_count": 0
     },
     "vodafone_de": {
       "status": "ok",
-      "scraped_at": "2026-12-03T00:06:43.488051+00:00",
+      "scraped_at": "2026-12-04T02:58:44.403039+00:00",
       "device_count": 15
     },
     "telekom_de": {
       "status": "ok",
-      "scraped_at": "2026-12-03T00:06:43.489612+00:00",
-      "device_count": 8
+      "scraped_at": "2026-12-04T02:58:44.404474+00:00",
+      "device_count": 7
     },
     "o2_de": {
       "status": "ok",
-      "scraped_at": "2026-12-03T00:06:43.489657+00:00",
+      "scraped_at": "2026-12-04T02:58:44.404527+00:00",
       "device_count": 0
     },
     "amazon_de": {
       "status": "ok",
-      "scraped_at": "2026-12-03T00:06:43.500298+00:00",
-      "device_count": 17
+      "scraped_at": "2026-12-04T02:58:44.405097+00:00",
+      "device_count": 0
     },
     "mediamarkt_de": {
       "status": "ok",
-      "scraped_at": "2026-12-03T00:06:43.500349+00:00",
+      "scraped_at": "2026-12-04T02:58:44.405144+00:00",
       "device_count": 0
     }
   }
