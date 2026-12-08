@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-07T11:10:57.365081+00:00",
+  "scraped_at": "2026-12-08T12:57:16.688617+00:00",
   "prices": {
     "google-pixel-10-pro-xl": {
       "vodafone_de": {
@@ -10,7 +10,7 @@
         "url": "https://www.vodafone.de/privat/handys/google-pixel-11-pro-xl.html",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-07T11:11:20.955089+00:00"
+        "scraped_at": "2026-12-08T12:57:42.837401+00:00"
       }
     },
     "google-pixel-10a": {
@@ -22,17 +22,7 @@
         "url": "https://www.vodafone.de/privat/handys/google-pixel-10a.html",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-07T11:11:20.954972+00:00"
-      },
-      "telekom_de": {
-        "upfront_price": 0.0,
-        "monthly_price": 181.0,
-        "contract_months": 24,
-        "total_cost": 4344.0,
-        "url": "https://www.telekom.de/shop/geraet/google/google-pixel-11/frost-256-gb?tariffId=MF_17791&categoryId=smartphones&forwardTradeInApplied=true",
-        "in_stock": true,
-        "currency": "EUR",
-        "scraped_at": "2026-12-07T11:11:28.900035+00:00"
+        "scraped_at": "2026-12-08T12:57:42.837287+00:00"
       }
     },
     "apple-iphone-17-pro-256gb": {
@@ -44,7 +34,17 @@
         "url": "https://www.vodafone.de/privat/handys/iphone-17-pro.html",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-07T11:11:20.955023+00:00"
+        "scraped_at": "2026-12-08T12:57:42.837338+00:00"
+      },
+      "telekom_de": {
+        "upfront_price": 0.0,
+        "monthly_price": 34.5,
+        "contract_months": 24,
+        "total_cost": 828.0,
+        "url": "https://www.telekom.de/shop/geraet/apple/apple-iphone-duo/nachthimmel-256-gb?tariffId=MF_17791&categoryId=smartphones&forwardTradeInApplied=true",
+        "in_stock": true,
+        "currency": "EUR",
+        "scraped_at": "2026-12-08T12:57:51.803664+00:00"
       }
     },
     "apple-iphone-17-pro-max-256gb": {
@@ -56,17 +56,17 @@
         "url": "https://www.vodafone.de/privat/handys/iphone-17-pro-max.html",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-07T11:11:20.955031+00:00"
+        "scraped_at": "2026-12-08T12:57:42.837345+00:00"
       },
       "telekom_de": {
         "upfront_price": 0.0,
-        "monthly_price": 24.5,
+        "monthly_price": 22.5,
         "contract_months": 24,
-        "total_cost": 588.0,
-        "url": "https://www.telekom.de/shop/geraet/apple/apple-iphone-17-pro-max/silber-256-gb?tariffId=MF_17791&categoryId=smartphones&forwardTradeInApplied=true",
+        "total_cost": 540.0,
+        "url": "https://www.telekom.de/shop/geraet/apple/apple-iphone-18-pro-max/burgunder-256-gb?tariffId=MF_17791&categoryId=smartphones&forwardTradeInApplied=true",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-07T11:11:29.104233+00:00"
+        "scraped_at": "2026-12-08T12:57:51.722030+00:00"
       }
     },
     "samsung-galaxy-s25-256gb": {
@@ -78,17 +78,7 @@
         "url": "https://www.vodafone.de/privat/handys/samsung-galaxy-s25.html",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-07T11:11:20.955199+00:00"
-      },
-      "telekom_de": {
-        "upfront_price": 0.0,
-        "monthly_price": 16.5,
-        "contract_months": 24,
-        "total_cost": 396.0,
-        "url": "https://www.telekom.de/shop/geraet/samsung/samsung-galaxy-s26-fe/pistachio-256-gb?tariffId=MF_17791&categoryId=smartphones&forwardTradeInApplied=true",
-        "in_stock": true,
-        "currency": "EUR",
-        "scraped_at": "2026-12-07T11:11:29.127617+00:00"
+        "scraped_at": "2026-12-08T12:57:42.837509+00:00"
       }
     },
     "samsung-galaxy-s25-ultra-256gb": {
@@ -100,7 +90,7 @@
         "url": "https://www.vodafone.de/privat/handys/samsung-galaxy-s26-ultra.html",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-07T11:11:20.955014+00:00"
+        "scraped_at": "2026-12-08T12:57:42.837330+00:00"
       }
     },
     "apple-iphone-17-256gb": {
@@ -112,7 +102,7 @@
         "url": "https://www.vodafone.de/privat/handys/iphone-17.html",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-07T11:11:20.955037+00:00"
+        "scraped_at": "2026-12-08T12:57:42.837352+00:00"
       }
     },
     "samsung-galaxy-z-fold7": {
@@ -124,7 +114,7 @@
         "url": "https://www.vodafone.de/privat/handys/samsung-galaxy-z-fold7.html",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-07T11:11:20.955206+00:00"
+        "scraped_at": "2026-12-08T12:57:42.837515+00:00"
       }
     },
     "apple-iphone-air": {
@@ -136,7 +126,7 @@
         "url": "https://www.vodafone.de/privat/handys/iphone-air.html",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-07T11:11:20.955067+00:00"
+        "scraped_at": "2026-12-08T12:57:42.837380+00:00"
       }
     },
     "apple-iphone-17e": {
@@ -148,7 +138,7 @@
         "url": "https://www.vodafone.de/privat/handys/iphone-17e.html",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-07T11:11:20.955075+00:00"
+        "scraped_at": "2026-12-08T12:57:42.837387+00:00"
       }
     },
     "apple-iphone-16-256gb": {
@@ -160,7 +150,7 @@
         "url": "https://www.vodafone.de/privat/handys/iphone-16e.html",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-07T11:11:20.955212+00:00"
+        "scraped_at": "2026-12-08T12:57:42.837522+00:00"
       }
     },
     "samsung-galaxy-a57": {
@@ -172,7 +162,7 @@
         "url": "https://www.vodafone.de/privat/handys/samsung-galaxy-a17-5g.html",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-07T11:11:20.955219+00:00"
+        "scraped_at": "2026-12-08T12:57:42.837529+00:00"
       }
     },
     "samsung-galaxy-s25-plus-256gb": {
@@ -184,7 +174,7 @@
         "url": "https://www.vodafone.de/privat/handys/samsung-galaxy-s26-plus.html",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-07T11:11:20.955103+00:00"
+        "scraped_at": "2026-12-08T12:57:42.837415+00:00"
       }
     },
     "google-pixel-9-pro-fold": {
@@ -196,7 +186,7 @@
         "url": "https://www.vodafone.de/privat/handys/google-pixel-11-pro-fold.html",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-07T11:11:20.955150+00:00"
+        "scraped_at": "2026-12-08T12:57:42.837462+00:00"
       }
     },
     "xiaomi-17": {
@@ -208,65 +198,7 @@
         "url": "https://www.vodafone.de/privat/handys/xiaomi-17t.html",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-07T11:11:20.955178+00:00"
-      },
-      "telekom_de": {
-        "upfront_price": 0.0,
-        "monthly_price": 20.5,
-        "contract_months": 24,
-        "total_cost": 492.0,
-        "url": "https://www.telekom.de/shop/geraet/xiaomi/xiaomi-17-ultra/starlit-green-512-gb?tariffId=MF_17791&categoryId=smartphones&forwardTradeInApplied=true",
-        "in_stock": true,
-        "currency": "EUR",
-        "scraped_at": "2026-12-07T11:11:29.226474+00:00"
-      }
-    },
-    "samsung-galaxy-s26-plus-256gb": {
-      "telekom_de": {
-        "upfront_price": 0.0,
-        "monthly_price": 35.0,
-        "contract_months": 24,
-        "total_cost": 840.0,
-        "url": "https://www.telekom.de/shop/geraet/samsung/samsung-galaxy-s26plus/white-256-gb?tariffId=MF_17791&categoryId=smartphones&forwardTradeInApplied=true",
-        "in_stock": true,
-        "currency": "EUR",
-        "scraped_at": "2026-12-07T11:11:29.062348+00:00"
-      }
-    },
-    "xiaomi-redmi-note-15-pro-256gb": {
-      "telekom_de": {
-        "upfront_price": 0.0,
-        "monthly_price": 9.5,
-        "contract_months": 24,
-        "total_cost": 228.0,
-        "url": "https://www.telekom.de/shop/geraet/xiaomi/xiaomi-redmi-note-17-pro-max-5g/black-256-gb?tariffId=MF_17791&categoryId=smartphones&forwardTradeInApplied=true",
-        "in_stock": true,
-        "currency": "EUR",
-        "scraped_at": "2026-12-07T11:11:29.142012+00:00"
-      }
-    },
-    "nothing-phone-3a-pro-256gb": {
-      "telekom_de": {
-        "upfront_price": 0.0,
-        "monthly_price": 11.5,
-        "contract_months": 24,
-        "total_cost": 276.0,
-        "url": "https://www.telekom.de/shop/geraet/nothing/nothing-phone-4a-pro/silber-256-gb?tariffId=MF_17791&categoryId=smartphones&forwardTradeInApplied=true",
-        "in_stock": true,
-        "currency": "EUR",
-        "scraped_at": "2026-12-07T11:11:29.159313+00:00"
-      }
-    },
-    "xiaomi-15t-256gb": {
-      "telekom_de": {
-        "upfront_price": 0.0,
-        "monthly_price": 13.5,
-        "contract_months": 24,
-        "total_cost": 324.0,
-        "url": "https://www.telekom.de/shop/geraet/xiaomi/xiaomi-17t/violet-256-gb?tariffId=MF_17791&categoryId=smartphones&forwardTradeInApplied=true",
-        "in_stock": true,
-        "currency": "EUR",
-        "scraped_at": "2026-12-07T11:11:29.198759+00:00"
+        "scraped_at": "2026-12-08T12:57:42.837490+00:00"
       }
     }
   }
