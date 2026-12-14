@@ -1529,6 +1529,18 @@
       "raw_name": "Apple iPhone 13 Mini, 512GB, Mitternacht - (Generalüberholt)",
       "scraped_at": "2026-12-06T10:03:58.639754+00:00",
       "suggested_id": "apple-iphone-13-mini-mitternacht-512gb"
+    },
+    {
+      "source": "amazon_de",
+      "raw_name": "Xiaomi 18 Pro Max 12+256GB Black",
+      "scraped_at": "2026-12-14T17:02:35.850058+00:00",
+      "suggested_id": "xiaomi-18-pro-max-12-256gb"
+    },
+    {
+      "source": "amazon_de",
+      "raw_name": "Oppo Find X10 Pro Max 5G Smartphone 12GB+512GB, Triple-200MP, Titanium Grey",
+      "scraped_at": "2026-12-14T17:03:00.449293+00:00",
+      "suggested_id": "oppo-find-x10-pro-max-512gb"
     }
   ]
 }
