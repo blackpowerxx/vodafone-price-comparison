@@ -1541,6 +1541,12 @@
       "raw_name": "Oppo Find X10 Pro Max 5G Smartphone 12GB+512GB, Triple-200MP, Titanium Grey",
       "scraped_at": "2026-12-14T17:03:00.449293+00:00",
       "suggested_id": "oppo-find-x10-pro-max-512gb"
+    },
+    {
+      "source": "amazon_de",
+      "raw_name": "Sony Xperia 10 III 5G - Smartphone 128GB, 6GB RAM, Dual SIM, Black",
+      "scraped_at": "2026-12-18T07:55:05.548952+00:00",
+      "suggested_id": "sony-xperia-10-iii-128gb"
     }
   ]
 }
