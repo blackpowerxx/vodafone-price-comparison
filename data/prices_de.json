@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-23T08:30:45.129736+00:00",
+  "scraped_at": "2026-12-24T08:29:38.615760+00:00",
   "prices": {
     "apple-iphone-17-pro-256gb": {
       "vodafone_de": {
@@ -10,7 +10,7 @@
         "url": "https://www.vodafone.de/privat/handys/iphone-18-pro.html",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-23T08:31:28.213083+00:00"
+        "scraped_at": "2026-12-24T08:30:18.730959+00:00"
       },
       "telekom_de": {
         "upfront_price": 0.0,
@@ -20,7 +20,7 @@
         "url": "https://www.telekom.de/shop/geraet/apple/apple-iphone-duo/nachthimmel-256-gb?tariffId=MF_17791&categoryId=smartphones&forwardTradeInApplied=true",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-23T08:31:39.897898+00:00"
+        "scraped_at": "2026-12-24T08:30:26.912291+00:00"
       }
     },
     "apple-iphone-17-pro-max-256gb": {
@@ -32,7 +32,7 @@
         "url": "https://www.vodafone.de/privat/handys/iphone-18-pro-max.html",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-23T08:31:28.213102+00:00"
+        "scraped_at": "2026-12-24T08:30:18.730978+00:00"
       },
       "telekom_de": {
         "upfront_price": 0.0,
@@ -42,7 +42,7 @@
         "url": "https://www.telekom.de/shop/geraet/apple/apple-iphone-18-pro-max/burgunder-256-gb?tariffId=MF_17791&categoryId=smartphones&forwardTradeInApplied=true",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-23T08:31:39.846978+00:00"
+        "scraped_at": "2026-12-24T08:30:26.876740+00:00"
       }
     },
     "samsung-galaxy-s25-256gb": {
@@ -54,7 +54,7 @@
         "url": "https://www.vodafone.de/privat/handys/samsung-galaxy-s25.html",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-23T08:31:28.213351+00:00"
+        "scraped_at": "2026-12-24T08:30:18.731214+00:00"
       },
       "telekom_de": {
         "upfront_price": 0.0,
@@ -64,7 +64,7 @@
         "url": "https://www.telekom.de/shop/geraet/samsung/samsung-galaxy-s26-fe/pistachio-256-gb?tariffId=MF_17791&categoryId=smartphones&forwardTradeInApplied=true",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-23T08:31:39.978028+00:00"
+        "scraped_at": "2026-12-24T08:30:26.987173+00:00"
       }
     },
     "samsung-galaxy-s25-ultra-256gb": {
@@ -76,17 +76,17 @@
         "url": "https://www.vodafone.de/privat/handys/samsung-galaxy-s26-ultra.html",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-23T08:31:28.213128+00:00"
+        "scraped_at": "2026-12-24T08:30:18.731005+00:00"
       },
       "amazon_de": {
-        "upfront_price": 843.69,
+        "upfront_price": 860.56,
         "monthly_price": null,
         "contract_months": null,
-        "total_cost": 843.69,
+        "total_cost": 860.56,
         "url": "https://www.amazon.de/dp/B0F2GYTTDB",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-23T08:32:07.157488+00:00"
+        "scraped_at": "2026-12-24T08:30:53.691270+00:00"
       }
     },
     "apple-iphone-17-256gb": {
@@ -98,7 +98,7 @@
         "url": "https://www.vodafone.de/privat/handys/iphone-17.html",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-23T08:31:28.213136+00:00"
+        "scraped_at": "2026-12-24T08:30:18.731013+00:00"
       }
     },
     "samsung-galaxy-z-fold7": {
@@ -110,7 +110,7 @@
         "url": "https://www.vodafone.de/privat/handys/samsung-galaxy-z-fold7.html",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-23T08:31:28.213358+00:00"
+        "scraped_at": "2026-12-24T08:30:18.731220+00:00"
       }
     },
     "apple-iphone-air": {
@@ -122,7 +122,7 @@
         "url": "https://www.vodafone.de/privat/handys/iphone-air.html",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-23T08:31:28.213177+00:00"
+        "scraped_at": "2026-12-24T08:30:18.731062+00:00"
       }
     },
     "apple-iphone-17e": {
@@ -134,7 +134,7 @@
         "url": "https://www.vodafone.de/privat/handys/iphone-17e.html",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-23T08:31:28.213186+00:00"
+        "scraped_at": "2026-12-24T08:30:18.731070+00:00"
       }
     },
     "apple-iphone-16-256gb": {
@@ -146,7 +146,7 @@
         "url": "https://www.vodafone.de/privat/handys/iphone-16e.html",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-23T08:31:28.213366+00:00"
+        "scraped_at": "2026-12-24T08:30:18.731228+00:00"
       }
     },
     "google-pixel-10a": {
@@ -158,7 +158,7 @@
         "url": "https://www.vodafone.de/privat/handys/google-pixel-10a.html",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-23T08:31:28.213299+00:00"
+        "scraped_at": "2026-12-24T08:30:18.731166+00:00"
       }
     },
     "google-pixel-10-pro-xl": {
@@ -170,7 +170,7 @@
         "url": "https://www.vodafone.de/privat/handys/google-pixel-11-pro-xl.html",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-23T08:31:28.213218+00:00"
+        "scraped_at": "2026-12-24T08:30:18.731098+00:00"
       },
       "amazon_de": {
         "upfront_price": 1362.55,
@@ -180,7 +180,7 @@
         "url": "https://www.amazon.de/dp/B0D7V1PHTB",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-23T08:32:19.381188+00:00"
+        "scraped_at": "2026-12-24T08:31:05.942966+00:00"
       }
     },
     "samsung-galaxy-a57": {
@@ -192,7 +192,7 @@
         "url": "https://www.vodafone.de/privat/handys/samsung-galaxy-a17-5g.html",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-23T08:31:28.213373+00:00"
+        "scraped_at": "2026-12-24T08:30:18.731234+00:00"
       }
     },
     "samsung-galaxy-s25-plus-256gb": {
@@ -204,7 +204,7 @@
         "url": "https://www.vodafone.de/privat/handys/samsung-galaxy-s26-plus.html",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-23T08:31:28.213235+00:00"
+        "scraped_at": "2026-12-24T08:30:18.731112+00:00"
       }
     },
     "google-pixel-9-pro-fold": {
@@ -216,7 +216,7 @@
         "url": "https://www.vodafone.de/privat/handys/google-pixel-11-pro-fold.html",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-23T08:31:28.213292+00:00"
+        "scraped_at": "2026-12-24T08:30:18.731159+00:00"
       }
     },
     "xiaomi-17": {
@@ -228,31 +228,7 @@
         "url": "https://www.vodafone.de/privat/handys/xiaomi-17t.html",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-23T08:31:28.213330+00:00"
-      }
-    },
-    "xiaomi-poco-x8-pro-max-512gb": {
-      "amazon_de": {
-        "upfront_price": 445.29,
-        "monthly_price": null,
-        "contract_months": null,
-        "total_cost": 445.29,
-        "url": "https://www.amazon.de/dp/B0GHNTDPBV",
-        "in_stock": true,
-        "currency": "EUR",
-        "scraped_at": "2026-12-23T08:31:51.216888+00:00"
-      }
-    },
-    "xiaomi-15t-pro-512gb": {
-      "amazon_de": {
-        "upfront_price": 582.27,
-        "monthly_price": null,
-        "contract_months": null,
-        "total_cost": 582.27,
-        "url": "https://www.amazon.de/dp/B08NB7FCTC",
-        "in_stock": true,
-        "currency": "EUR",
-        "scraped_at": "2026-12-23T08:32:03.999624+00:00"
+        "scraped_at": "2026-12-24T08:30:18.731195+00:00"
       }
     },
     "google-pixel-10-pro-256gb": {
@@ -264,19 +240,43 @@
         "url": "https://www.amazon.de/dp/B0GGC2HBBY",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-23T08:31:54.649197+00:00"
+        "scraped_at": "2026-12-24T08:31:05.997258+00:00"
       }
     },
-    "google-pixel-10-128gb": {
+    "xiaomi-poco-x8-pro-max-512gb": {
       "amazon_de": {
-        "upfront_price": 406.72,
+        "upfront_price": 487.31,
         "monthly_price": null,
         "contract_months": null,
-        "total_cost": 406.72,
-        "url": "https://www.amazon.de/dp/B0GGC9FJM7",
+        "total_cost": 487.31,
+        "url": "https://www.amazon.de/dp/B0GHNTDPBV",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-23T08:32:22.569082+00:00"
+        "scraped_at": "2026-12-24T08:30:41.028715+00:00"
+      }
+    },
+    "xiaomi-15t-pro-512gb": {
+      "amazon_de": {
+        "upfront_price": 582.27,
+        "monthly_price": null,
+        "contract_months": null,
+        "total_cost": 582.27,
+        "url": "https://www.amazon.de/dp/B08NB7FCTC",
+        "in_stock": true,
+        "currency": "EUR",
+        "scraped_at": "2026-12-24T08:30:50.560985+00:00"
+      }
+    },
+    "apple-iphone-16e-256gb": {
+      "amazon_de": {
+        "upfront_price": 1050.0,
+        "monthly_price": null,
+        "contract_months": null,
+        "total_cost": 1050.0,
+        "url": "https://www.amazon.de/dp/B0F54GZKP9",
+        "in_stock": true,
+        "currency": "EUR",
+        "scraped_at": "2026-12-24T08:30:44.217751+00:00"
       }
     },
     "xiaomi-15t-256gb": {
@@ -288,43 +288,55 @@
         "url": "https://www.amazon.de/dp/B0GS6C6FP1",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-23T08:32:10.301078+00:00"
+        "scraped_at": "2026-12-24T08:30:56.824031+00:00"
       }
     },
     "xiaomi-redmi-note-15-pro-256gb": {
       "amazon_de": {
-        "upfront_price": 249.5,
+        "upfront_price": 251.26,
         "monthly_price": null,
         "contract_months": null,
-        "total_cost": 249.5,
+        "total_cost": 251.26,
         "url": "https://www.amazon.de/dp/B0H4HDGQT6",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-23T08:31:57.607981+00:00"
+        "scraped_at": "2026-12-24T08:30:44.290555+00:00"
       }
     },
     "xiaomi-poco-x8-pro-512gb": {
       "amazon_de": {
-        "upfront_price": 369.66,
+        "upfront_price": 352.86,
         "monthly_price": null,
         "contract_months": null,
-        "total_cost": 369.66,
-        "url": "https://www.amazon.de/dp/B0GHNGFXP5",
+        "total_cost": 352.86,
+        "url": "https://www.amazon.de/dp/B0GHN6G7M2",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-23T08:32:00.803484+00:00"
+        "scraped_at": "2026-12-24T08:31:18.361377+00:00"
       }
     },
-    "apple-iphone-15-128gb": {
+    "samsung-galaxy-s25-128gb": {
       "amazon_de": {
-        "upfront_price": 657.99,
+        "upfront_price": 478.15,
         "monthly_price": null,
         "contract_months": null,
-        "total_cost": 657.99,
-        "url": "https://www.amazon.de/dp/B0CVJ23L79",
+        "total_cost": 478.15,
+        "url": "https://www.amazon.de/dp/B0FL851LKB",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-23T08:32:04.047968+00:00"
+        "scraped_at": "2026-12-24T08:30:59.858147+00:00"
+      }
+    },
+    "samsung-galaxy-s26-128gb": {
+      "amazon_de": {
+        "upfront_price": 874.58,
+        "monthly_price": null,
+        "contract_months": null,
+        "total_cost": 874.58,
+        "url": "https://www.amazon.de/dp/B0GHY19M5D",
+        "in_stock": true,
+        "currency": "EUR",
+        "scraped_at": "2026-12-24T08:31:02.868220+00:00"
       }
     },
     "google-pixel-10-pro-128gb": {
@@ -336,19 +348,31 @@
         "url": "https://www.amazon.de/dp/B0H634CFSV",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-23T08:32:19.421053+00:00"
+        "scraped_at": "2026-12-24T08:31:05.984036+00:00"
+      }
+    },
+    "google-pixel-10-128gb": {
+      "amazon_de": {
+        "upfront_price": 387.39,
+        "monthly_price": null,
+        "contract_months": null,
+        "total_cost": 387.39,
+        "url": "https://www.amazon.de/dp/B0GGC9FJM7",
+        "in_stock": true,
+        "currency": "EUR",
+        "scraped_at": "2026-12-24T08:31:09.049833+00:00"
       }
     },
     "google-pixel-9-256gb": {
       "amazon_de": {
-        "upfront_price": 589.79,
+        "upfront_price": 613.45,
         "monthly_price": null,
         "contract_months": null,
-        "total_cost": 589.79,
+        "total_cost": 613.45,
         "url": "https://www.amazon.de/dp/B0H62LV77B",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-23T08:32:19.366888+00:00"
+        "scraped_at": "2026-12-24T08:31:05.928845+00:00"
       }
     },
     "apple-iphone-17-pro-512gb": {
@@ -360,7 +384,7 @@
         "url": "https://www.amazon.de/dp/B0CVJXWFH2",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-23T08:32:25.814932+00:00"
+        "scraped_at": "2026-12-24T08:31:12.099770+00:00"
       }
     },
     "apple-iphone-15-pro-256gb": {
@@ -372,7 +396,19 @@
         "url": "https://www.amazon.de/dp/B0CVJSHFZ8",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-23T08:32:28.798065+00:00"
+        "scraped_at": "2026-12-24T08:31:15.195133+00:00"
+      }
+    },
+    "nothing-phone-4a-256gb": {
+      "amazon_de": {
+        "upfront_price": 360.5,
+        "monthly_price": null,
+        "contract_months": null,
+        "total_cost": 360.5,
+        "url": "https://www.amazon.de/dp/B0H3Q7QD4M",
+        "in_stock": true,
+        "currency": "EUR",
+        "scraped_at": "2026-12-24T08:31:21.541784+00:00"
       }
     },
     "xiaomi-poco-x8-pro-max-256gb": {
@@ -384,31 +420,19 @@
         "url": "https://www.amazon.de/dp/B0GHNHKZVN",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-23T08:32:31.834829+00:00"
-      }
-    },
-    "nothing-phone-4a-256gb": {
-      "amazon_de": {
-        "upfront_price": 360.5,
-        "monthly_price": null,
-        "contract_months": null,
-        "total_cost": 360.5,
-        "url": "https://www.amazon.de/dp/B0GHNXX9WY",
-        "in_stock": true,
-        "currency": "EUR",
-        "scraped_at": "2026-12-23T08:32:34.859973+00:00"
+        "scraped_at": "2026-12-24T08:31:21.592469+00:00"
       }
     },
     "xiaomi-poco-x8-256gb": {
       "amazon_de": {
-        "upfront_price": 310.83,
+        "upfront_price": 277.23,
         "monthly_price": null,
         "contract_months": null,
-        "total_cost": 310.83,
-        "url": "https://www.amazon.de/dp/B0GHNQL4DW",
+        "total_cost": 277.23,
+        "url": "https://www.amazon.de/dp/B0HGGDSN4T",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-23T08:32:34.917672+00:00"
+        "scraped_at": "2026-12-24T08:31:24.688263+00:00"
       }
     },
     "xiaomi-poco-x8-pro-256gb": {
@@ -420,7 +444,7 @@
         "url": "https://www.amazon.de/dp/B0GHNNV9LD",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-23T08:32:38.010718+00:00"
+        "scraped_at": "2026-12-24T08:31:24.674556+00:00"
       }
     },
     "sony-xperia-1-vii-256gb": {
@@ -432,7 +456,7 @@
         "url": "https://www.amazon.de/dp/B0GXZN69S1",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-23T08:32:41.061127+00:00"
+        "scraped_at": "2026-12-24T08:31:27.738550+00:00"
       }
     },
     "sony-xperia-10-vii": {
@@ -444,7 +468,7 @@
         "url": "https://www.amazon.de/dp/B0HDTKYBW2",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-23T08:32:47.383603+00:00"
+        "scraped_at": "2026-12-24T08:31:33.825238+00:00"
       }
     },
     "sony-xperia-1-vi-256gb": {
@@ -456,7 +480,7 @@
         "url": "https://www.amazon.de/dp/B0D3V56BRJ",
         "in_stock": true,
         "currency": "EUR",
-        "scraped_at": "2026-12-23T08:32:44.232098+00:00"
+        "scraped_at": "2026-12-24T08:31:30.793092+00:00"
       }
     }
   }

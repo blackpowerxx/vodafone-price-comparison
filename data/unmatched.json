@@ -1565,6 +1565,12 @@
       "raw_name": "Apple iPhone 13 Mini, 512GB, Rot - (Generalüberholt)",
       "scraped_at": "2026-12-23T08:32:03.983918+00:00",
       "suggested_id": "apple-iphone-13-mini-rot-512gb"
+    },
+    {
+      "source": "amazon_de",
+      "raw_name": "Poco F9 Pro, Smartphone 12+256 GB, White, 6330mAh Akku, 100W Laden",
+      "scraped_at": "2026-12-24T08:31:18.423803+00:00",
+      "suggested_id": "xiaomi-poco-f9-pro-12-100w-laden-256gb"
     }
   ]
 }
