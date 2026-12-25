@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-24T08:29:38.615760+00:00",
+  "scraped_at": "2026-12-25T08:45:10.350320+00:00",
   "prices": {
     "apple-iphone-17-pro-256gb": {
       "ee": {
@@ -10,7 +10,7 @@
         "url": "https://www.ee.co.uk/mobile/pay-monthly-phones-gallery",
         "in_stock": true,
         "currency": "GBP",
-        "scraped_at": "2026-12-24T08:29:44.830586+00:00"
+        "scraped_at": "2026-12-25T08:45:16.334628+00:00"
       }
     },
     "apple-iphone-17-pro-max-256gb": {
@@ -22,7 +22,7 @@
         "url": "https://www.ee.co.uk/mobile/pay-monthly-phones-gallery",
         "in_stock": true,
         "currency": "GBP",
-        "scraped_at": "2026-12-24T08:29:44.830622+00:00"
+        "scraped_at": "2026-12-25T08:45:16.334671+00:00"
       }
     },
     "samsung-galaxy-s25-256gb": {
@@ -34,7 +34,7 @@
         "url": "https://www.ee.co.uk/mobile/pay-monthly-phones-gallery",
         "in_stock": true,
         "currency": "GBP",
-        "scraped_at": "2026-12-24T08:29:44.830689+00:00"
+        "scraped_at": "2026-12-25T08:45:16.334751+00:00"
       }
     },
     "samsung-galaxy-a57": {
@@ -46,7 +46,7 @@
         "url": "https://www.ee.co.uk/mobile/pay-monthly-phones-gallery",
         "in_stock": true,
         "currency": "GBP",
-        "scraped_at": "2026-12-24T08:29:44.830700+00:00"
+        "scraped_at": "2026-12-25T08:45:16.334773+00:00"
       }
     },
     "apple-iphone-16-256gb": {
@@ -58,7 +58,7 @@
         "url": "https://www.ee.co.uk/mobile/pay-monthly-phones-gallery",
         "in_stock": true,
         "currency": "GBP",
-        "scraped_at": "2026-12-24T08:29:44.830663+00:00"
+        "scraped_at": "2026-12-25T08:45:16.334705+00:00"
       }
     },
     "google-pixel-10a": {
@@ -70,7 +70,7 @@
         "url": "https://www.ee.co.uk/mobile/pay-monthly-phones-gallery",
         "in_stock": true,
         "currency": "GBP",
-        "scraped_at": "2026-12-24T08:29:44.830669+00:00"
+        "scraped_at": "2026-12-25T08:45:16.334716+00:00"
       }
     },
     "samsung-galaxy-s25-ultra-256gb": {
@@ -82,7 +82,7 @@
         "url": "https://www.ee.co.uk/mobile/pay-monthly-phones-gallery",
         "in_stock": true,
         "currency": "GBP",
-        "scraped_at": "2026-12-24T08:29:44.830675+00:00"
+        "scraped_at": "2026-12-25T08:45:16.334727+00:00"
       }
     },
     "apple-iphone-17-256gb": {
@@ -94,7 +94,7 @@
         "url": "https://www.ee.co.uk/mobile/pay-monthly-phones-gallery",
         "in_stock": true,
         "currency": "GBP",
-        "scraped_at": "2026-12-24T08:29:44.830683+00:00"
+        "scraped_at": "2026-12-25T08:45:16.334740+00:00"
       }
     },
     "google-pixel-10-pro-xl": {
@@ -106,7 +106,7 @@
         "url": "https://www.ee.co.uk/mobile/pay-monthly-phones-gallery",
         "in_stock": true,
         "currency": "GBP",
-        "scraped_at": "2026-12-24T08:29:44.830695+00:00"
+        "scraped_at": "2026-12-25T08:45:16.334764+00:00"
       }
     },
     "samsung-galaxy-z-fold7": {
@@ -118,7 +118,19 @@
         "url": "https://www.ee.co.uk/mobile/pay-monthly-phones-gallery",
         "in_stock": true,
         "currency": "GBP",
-        "scraped_at": "2026-12-24T08:29:44.830705+00:00"
+        "scraped_at": "2026-12-25T08:45:16.334784+00:00"
+      }
+    },
+    "xiaomi-redmi-note-15-pro-256gb": {
+      "amazon_uk": {
+        "upfront_price": 315.83,
+        "monthly_price": null,
+        "contract_months": null,
+        "total_cost": 315.83,
+        "url": "https://www.amazon.co.uk/dp/B0H4H6P325",
+        "in_stock": true,
+        "currency": "GBP",
+        "scraped_at": "2026-12-25T08:46:03.183279+00:00"
       }
     }
   }
