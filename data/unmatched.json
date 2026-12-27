@@ -1571,6 +1571,12 @@
       "raw_name": "Poco F9 Pro, Smartphone 12+256 GB, White, 6330mAh Akku, 100W Laden",
       "scraped_at": "2026-12-24T08:31:18.423803+00:00",
       "suggested_id": "xiaomi-poco-f9-pro-12-100w-laden-256gb"
+    },
+    {
+      "source": "amazon_uk",
+      "raw_name": "POCO X8, Smartphone 8G+256GB, Orange, 8340mAh battery 67W Charging",
+      "scraped_at": "2026-12-27T08:29:04.663408+00:00",
+      "suggested_id": "xiaomi-poco-x8-8g-battery-67w-charging-256gb"
     }
   ]
 }
