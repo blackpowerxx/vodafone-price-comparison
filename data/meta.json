@@ -1,60 +1,60 @@
 {
-  "last_full_scrape": "2026-12-31T09:04:19.782394+00:00",
+  "last_full_scrape": "2027-01-01T09:29:16.315160+00:00",
   "sources": {
     "vodafone_uk": {
       "status": "error",
-      "scraped_at": "2026-12-31T09:06:42.782261+00:00",
+      "scraped_at": "2027-01-01T09:31:39.001654+00:00",
       "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.vodafone.co.uk/mobile/pay-monthly-contracts\", waiting until \"networkidle\"\n",
       "device_count": 0
     },
     "ee": {
       "status": "ok",
-      "scraped_at": "2026-12-31T09:06:42.784359+00:00",
+      "scraped_at": "2027-01-01T09:31:39.003804+00:00",
       "device_count": 10
     },
     "o2_uk": {
       "status": "ok",
-      "scraped_at": "2026-12-31T09:06:42.784418+00:00",
+      "scraped_at": "2027-01-01T09:31:39.003856+00:00",
       "device_count": 0
     },
     "three_uk": {
       "status": "ok",
-      "scraped_at": "2026-12-31T09:06:42.784438+00:00",
+      "scraped_at": "2027-01-01T09:31:39.003875+00:00",
       "device_count": 0
     },
     "amazon_uk": {
       "status": "ok",
-      "scraped_at": "2026-12-31T09:06:42.784453+00:00",
-      "device_count": 0
+      "scraped_at": "2027-01-01T09:31:39.005680+00:00",
+      "device_count": 1
     },
     "currys": {
       "status": "ok",
-      "scraped_at": "2026-12-31T09:06:42.784466+00:00",
+      "scraped_at": "2027-01-01T09:31:39.005715+00:00",
       "device_count": 0
     },
     "vodafone_de": {
       "status": "ok",
-      "scraped_at": "2026-12-31T09:06:42.787891+00:00",
+      "scraped_at": "2027-01-01T09:31:39.008967+00:00",
       "device_count": 15
     },
     "telekom_de": {
       "status": "ok",
-      "scraped_at": "2026-12-31T09:06:42.788569+00:00",
-      "device_count": 4
+      "scraped_at": "2027-01-01T09:31:39.010707+00:00",
+      "device_count": 13
     },
     "o2_de": {
       "status": "ok",
-      "scraped_at": "2026-12-31T09:06:42.788596+00:00",
+      "scraped_at": "2027-01-01T09:31:39.010741+00:00",
       "device_count": 0
     },
     "amazon_de": {
       "status": "ok",
-      "scraped_at": "2026-12-31T09:06:42.793952+00:00",
-      "device_count": 11
+      "scraped_at": "2027-01-01T09:31:39.020057+00:00",
+      "device_count": 21
     },
     "mediamarkt_de": {
       "status": "ok",
-      "scraped_at": "2026-12-31T09:06:42.793991+00:00",
+      "scraped_at": "2027-01-01T09:31:39.020115+00:00",
       "device_count": 0
     }
   }
